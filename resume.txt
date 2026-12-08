@@ -1,5 +1,5 @@
 # Vinit Miranda
-Hong Kong SAR | +852 5602 9830 | vinitmiranda@gmail.com | vmrnd.com | github.com/vmrnd | linkedin.com/in/vmrnd
+Hong Kong SAR | +852 5602 9830 | vmiranda@connect.hku.hk | vmrnd.com | github.com/vmrnd | linkedin.com/in/vmrnd
 
 ## SUMMARY
 Full-stack AI engineer, 7+ years across global finance (Morgan Stanley) and early-stage startups. As a music technologist: build tactile controllers, patch audio systems, and organize live music events.

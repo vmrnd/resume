@@ -1,0 +1,64 @@
+Vinit Miranda
+Hong Kong SAR | +852 5602 9830 | vmiranda@connect.hku.hk | vmrnd.com | github.com/vmrnd | linkedin.com/in/vmrnd
+
+SUMMARY
+Software engineer with seven years building production Python systems: a computer vision and MLOps pipeline from data collection to deployment, real-time financial data pipelines, automated media processing, and an embedded music-hardware product. BEng Computer Science, HKU. Now moving from industry engineering into research engineering.
+
+EXPERIENCE
+
+Kiremico, Hong Kong / Shenzhen
+Technical Lead | 2026 - Present
+- Building an automated audio processing pipeline covering stem separation, mixing and mastering.
+- Applying AI automation to content operations for the live video platform.
+
+The Matcher, Hong Kong
+R&D Software Engineer | Sep 2025 - Jul 2026
+- Took a zero-to-one MVP from prototype to launch as the backend and DevOps engineer, using Expo (React Native), Next.js, and PostgreSQL.
+- Integrated authentication (BetterAuth), payments (Stripe), object storage (AWS S3), end-to-end tests, and CI/CD on GitHub Actions and DigitalOcean.
+
+Troops, Hong Kong
+Technical Lead | Aug 2023 - Sep 2025
+- Led an agile team to launch MVP2 (Expo, Django), driving 80% user growth.
+- Re-architected the backend for speed and reliability, reaching 100% end-to-end API test coverage.
+
+Morgan Stanley, Hong Kong / London
+Technology Associate | Aug 2019 - Jul 2022
+- Built a Python and SQL data pipeline aggregating 1,000+ metrics into real-time Tableau dashboards used by 50+ traders.
+- Automated structured-products trading workflows in React, .NET, Java and Scala, saving 1,000+ hours per month.
+
+PROJECTS
+
+Footstats - Computer Vision for Match Analysis
+Founding Engineer | Jul 2026
+- Built an end-to-end computer vision and MLOps pipeline for player detection and tracking in match footage, producing automated highlights and per-match performance metrics.
+- Implemented the pipeline in Python (FastAPI) with PostgreSQL, and deployed it on DigitalOcean with Docker.
+
+OrthoPlay - Tactile Music Controllers
+Founder & Lead Designer | Oct 2026 - Present
+- Designing a plug-and-play system of tactile controllers and sound machines for music classrooms, covering rhythm, melody and harmony.
+- Owning the full stack from hardware to patched software, with patches written in Max/MSP and exported to embedded targets via RNBO.
+
+Independent Music Technology Work
+Jul 2022 - Present
+- Designed music curricula and technology workshops for organizations including the Youth Global Network, Hong Kong.
+- Built an interactive album art wall for ARTBAT and audio-reactive visual systems in Max/MSP and TouchDesigner.
+- Led a workshop for students with special needs in the Philippines, funded by the Gallant Ho Experiential Learning Fund (HKU).
+
+EDUCATION
+
+The University of Hong Kong
+Bachelor of Engineering in Computer Science | Aug 2015 - May 2019
+
+Nanyang Technological University, Singapore
+Exchange | Jan 2018 - May 2018
+
+SKILLS
+Languages: Python, C/C++, TypeScript/JavaScript, Go, Java, Rust
+Machine learning: computer vision (Ultralytics, Roboflow), model fine-tuning, inference pipelines, MLOps, evaluation metrics
+Data: SQL, PostgreSQL, MongoDB, pgvector, ETL pipelines, data analysis
+Infrastructure: Docker, Kubernetes, AWS, GCP, DigitalOcean, CI/CD, end-to-end testing
+Backend: FastAPI, Flask, Django, Node (Nest, Express), gRPC, REST
+Embedded and media: RNBO, Max/MSP, TouchDesigner
+
+LANGUAGES
+English (Fluent) | Chinese - Mandarin (Intermediate)

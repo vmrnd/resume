@@ -20,9 +20,9 @@ from pathlib import Path
 import build
 
 HERE = Path(__file__).resolve().parent
-PDF = build.OUT_PDF
-HTML = build.OUT_HTML
-PLAIN = build.OUT_PLAIN
+_args = [a for a in sys.argv[1:] if not a.startswith("--")]
+SRC = (build.ROOT / _args[0]) if _args else build.SRC
+PDF, HTML, PLAIN = build.paths(SRC)
 
 # Sections ATS vendors reliably recognise. Others are usually still indexed,
 # but these are the names that map to fixed fields.
@@ -211,7 +211,7 @@ def check_pdf():
 
 
 def main():
-    src = build.SRC.read_text(encoding="utf-8")
+    src = SRC.read_text(encoding="utf-8")
     doc = build.parse(src)
 
     check_source(src, doc)

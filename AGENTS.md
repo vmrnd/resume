@@ -11,7 +11,8 @@ CityU School of Creative Media as a parallel track.
 ```
 Resume.pdf                  original, untouched - do not edit
 Research Proposal.pdf       user's own document - leave alone
-resume.txt                  SOURCE OF TRUTH - edit this only
+resume.txt                  SOURCE OF TRUTH - general CV (MPhil / RA)
+resume-research-assistant.txt  variant: HKU Prof. Max Shen RA application
 AGENTS.md                   this file
 scripts/build.py            resume.txt -> output/*
 scripts/check_ats.py        validates the above; exit 1 on failure
@@ -26,6 +27,10 @@ output/resume-plain.txt            generated (paste-ready for ATS forms)
 cd ~/dev/resume
 python3 scripts/build.py      # prints "one page" or a warning if it spills to two
 python3 scripts/check_ats.py  # 0 failures / 0 warnings is the target
+
+# a variant CV: same pipeline, output named after the source
+python3 scripts/build.py resume-research-assistant.txt
+python3 scripts/check_ats.py resume-research-assistant.txt
 ```
 
 Chrome is required for the PDF (`CHROME=/path/to/chrome` to override;
@@ -63,8 +68,9 @@ Highest degree is a bachelor's, which is why the MPhil route is the target.
 
 - Summary has a grammatical fragment: "As a music technologist: build…" — user's own
   wording, flagged but not changed.
-- CV shows `vinitmiranda@gmail.com`; application emails were sent from
-  `vmiranda@connect.hku.hk`. User's choice to keep Gmail as the durable contact.
+- Contact email on both CVs is `vmiranda@connect.hku.hk` (switched from Gmail to match
+  outbound applications). The HKU Connect account may lapse after graduation; Gmail
+  `vinitmiranda@gmail.com` is the fallback if that happens.
 - OrthoPlay start date (Oct 2026) makes it one month old, same as Footstats (Jul 2026).
 - MPhil vs 4-year PhD at HKU i-School is unresolved; CityU SCM supervisor replies
   indicated MPhil is the right framing there.
