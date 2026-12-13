@@ -52,9 +52,11 @@ SRC = ROOT / "resume.txt"
 def paths(src_path):
     """Output paths for a source file. resume.txt keeps the original names."""
     stem = Path(src_path).stem
-    suffix = stem.lower().replace("resume", "").strip("-_")
+    suffix = ""
+    if stem.lower().startswith("resume"):
+        suffix = stem[6:].strip("-_")
     if suffix:
-        nice = "-".join(p.capitalize() for p in suffix.split("-"))
+        nice = "-".join(p if p.isupper() else p.capitalize() for p in suffix.split("-"))
         return (
             OUT_DIR / f"Vinit-Miranda-{nice}.pdf",
             OUT_DIR / f"{stem}.html",
