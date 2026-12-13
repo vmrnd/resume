@@ -9,7 +9,6 @@ CityU School of Creative Media as a parallel track.
 ## Layout
 
 ```
-Resume.pdf                  original, untouched - do not edit
 Research Proposal.pdf       user's own document - leave alone
 resume.txt                  SOURCE OF TRUTH - general CV (MPhil / RA)
 resume-research-assistant.txt  variant: HKU Prof. Max Shen RA application
