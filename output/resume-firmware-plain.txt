@@ -1,0 +1,62 @@
+Vinit Miranda
+Hong Kong SAR | +852 5602 9830 | vmiranda@connect.hku.hk | vmrnd.com | github.com/vmrnd | linkedin.com/in/vmrnd
+
+SUMMARY
+Software engineer with seven years building production systems and a hardware product in development. Works across the stack from ARM-based controller firmware and BLE MIDI to React Native and SwiftUI apps. BEng Computer Science, HKU. Seeking a firmware engineering role.
+
+EXPERIENCE
+
+Kiremico, Hong Kong / Shenzhen
+Technical Lead | 2026 - Present
+- Building an automated audio pipeline covering stem separation, mixing and mastering, implemented as a signal-processing pipeline.
+- Applying AI automation to content operations, including social media, for the live video platform.
+
+The Matcher, Hong Kong
+R&D Software Engineer | Sep 2025 - Jul 2026
+- Shipped a zero-to-one mobile MVP (Expo, React Native) to launch as the backend and DevOps engineer, using Next.js and PostgreSQL.
+- Integrated authentication (BetterAuth), payments (Stripe), object storage (AWS S3), end-to-end tests, and CI/CD on GitHub Actions and DigitalOcean.
+
+Troops, Hong Kong
+Technical Lead | Aug 2023 - Sep 2025
+- Led an agile team to launch MVP2 (Expo, Django), driving 80% user growth.
+- Re-architected the backend for speed and reliability, reaching 100% end-to-end API test coverage.
+
+Morgan Stanley, Hong Kong / London
+Technology Associate | Aug 2019 - Jul 2022
+- Built a Python and SQL data pipeline aggregating 1,000+ metrics into real-time Tableau dashboards used by 50+ traders.
+- Automated structured-products trading workflows in React, .NET, Java and Scala, saving 1,000+ hours per month.
+
+PROJECTS
+
+OrthoPlay - Tactile Music Controllers
+Founder & Lead Designer | Oct 2026 - Present
+- Designing a plug-and-play system of tactile controllers and sound machines for music classrooms, covering rhythm, melody and harmony.
+- Developing controller firmware on Raspberry Pi Pico (ARM Cortex-M0+), including BLE MIDI and USB MIDI connectivity.
+- Owning the full stack from controller hardware to embedded software, writing patches in Max/MSP and exporting them to embedded C++ targets with RNBO.
+
+Footstats - Computer Vision for Match Analysis
+Founding Engineer | Jul 2026
+- Built an end-to-end computer vision pipeline for player detection and tracking in match footage, deployed with Docker on DigitalOcean.
+
+Independent Music Technology Work
+Jul 2022 - Present
+- Built an interactive album art wall for ARTBAT and audio-reactive visual systems in Max/MSP and TouchDesigner for live performance.
+
+EDUCATION
+
+The University of Hong Kong
+Bachelor of Engineering in Computer Science | Aug 2015 - May 2019
+
+Nanyang Technological University, Singapore
+Exchange | Jan 2018 - May 2018
+
+SKILLS
+Languages: C, C++, Python, TypeScript/JavaScript, Go, Java, Rust, Swift
+Embedded: C/C++ firmware, Raspberry Pi Pico (ARM Cortex-M0+), BLE MIDI, USB MIDI, RNBO C++ export, Max/MSP, real-time audio and DSP, hardware-software integration
+Mobile: React Native (Expo), SwiftUI
+Systems: Linux, Docker, Kubernetes, CI/CD, end-to-end testing
+Data: SQL, PostgreSQL, MongoDB, pgvector, ETL pipelines
+AI: computer vision (Ultralytics, Roboflow), model fine-tuning, inference pipelines, MLOps
+
+LANGUAGES
+English (Fluent) | Chinese - Mandarin (Intermediate)
