@@ -12,6 +12,8 @@ CityU School of Creative Media as a parallel track.
 Research Proposal.pdf       user's own document - leave alone
 resume.txt                  SOURCE OF TRUTH - general CV (MPhil / RA)
 resume-research-assistant.txt  variant: HKU Prof. Max Shen RA application
+resume-HKU-programmer.txt   variant: HKU Faculty of Education Programmer (Ref. 538181)
+resume-HKU-software-RA.txt  variant: HKU Civil Engineering RA I/II Software (Ref. 537703)
 AGENTS.md                   this file
 scripts/build.py            resume.txt -> output/*
 scripts/check_ats.py        validates the above; exit 1 on failure
